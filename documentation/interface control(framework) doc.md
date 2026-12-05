@@ -11,7 +11,7 @@ on_s= number of value that indicates the sprite to use on the button when held d
 off_s= number of value that indicates the sprite to use on the button when not held down,\
 tc = Use the color that will become transparent on the outside of the Sprite.
 
-###  mouse data(just read):
+###  mouse data(only used for reading data):
  m={x:0,y:0,left:false,middle:false,right:false };\
 x = mouse x position,\
 y = mouse y position,\
