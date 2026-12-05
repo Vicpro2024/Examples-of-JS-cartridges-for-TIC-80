@@ -42,7 +42,7 @@ y_val = if the slide moves along the y-axis,\
 bx: initial x-coordinate of the ball (moving part, relative to the slide coordinate),\
 by: initial y-coordinate of the ball (moving part, relative to the slide coordinate),\
 bxs: size x of the ball (moving part),\
-bys: size y of the ball (moving part),/
+bys: size y of the ball (moving part),\
 sc = scale;
 ## functions:
 
