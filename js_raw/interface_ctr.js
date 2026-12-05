@@ -113,6 +113,6 @@ spr(sl.bl_s,x+sl.bx,y+sl.by,sl.tc,1,fl,0,sl.bxs/8,sl.bys/8)
 function TIC(){
 cls(9)
 
-mouse_up()//not dell
+mouse_up()//not del
 }
 
