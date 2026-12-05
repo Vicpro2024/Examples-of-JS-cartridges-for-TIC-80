@@ -110,3 +110,9 @@ spr(sl.bk_s,x,y,sl.tc,sl.sc,fl,sl.rt,sl.xs/8,sl.ys/8)
 spr(sl.bl_s,x+sl.bx,y+sl.by,sl.tc,1,fl,0,sl.bxs/8,sl.bys/8)
 }
 
+function TIC(){
+cls(9)
+
+mouse_up()//not dell
+}
+
