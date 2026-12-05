@@ -1,15 +1,6 @@
 # interface control documentaion
 
 ## data groups:
-### buttons:
-a series of data that a button needs, none should be missing(use const or let).\
-bt_id={xs,ys,on_s,off_s,fl,tc}\
-bt_id = button name,\
-xs= x axis size(pixels),\
-ys= y axis size(pixels),\
-on_s= number of value that indicates the sprite to use on the button when held down,\
-off_s= number of value that indicates the sprite to use on the button when not held down,\
-tc = Use the color that will become transparent on the outside of the Sprite.
 
 ###  mouse data(only used for reading data):
  m={x:0,y:0,left:false,middle:false,right:false };\
@@ -26,7 +17,31 @@ left = Hold down the left mouse button anywhere on the screen in the previous fr
 middle = Hold down the middle mouse button anywhere on the screen in the previous frame,(it is not supported on Android),\
 right = Hold down the right mouse button anywhere on the screen in the previous frame,(it is not supported on Android).
 
+### buttons:
+a series of data that a button needs, none should be missing(use const or let).\
+bt_id={xs,ys,on_s,off_s,tc}\
+bt_id = button name,\
+xs= x axis size(pixels),\
+ys= y axis size(pixels),\
+on_s= number of value that indicates the sprite to use on the button when held down,\
+off_s= number of value that indicates the sprite to use on the button when not held down,\
+tc = Use the color that will become transparent on the outside of the Sprite.
 
+### slides:
+a series of data that a slide needs, none should be missing(use let).\
+sl_id={xs,ys,on_s,off_s,tc,x_val,y_val}\
+sl_id = slide name,\
+xs= x axis size(pixels),\
+ys= y axis size(pixels),\
+bk_s= number of value that indicates the sprite to slide background ,\
+bl_s= number of value that indicates the sprite to slide ball(moving part),\
+tc = Use the color that will become transparent on the outside of the Sprite,\
+x_val = if the slide moves along the x-axis,\
+y_val = if the slide moves along the y-axis,\
+bx: initial x-coordinate of the ball (moving part, relative to the slide coordinate),\
+by: initial y-coordinate of the ball (moving part, relative to the slide coordinate),\
+bxs: size x of the ball (moving part),\
+bys: size y of the ball (moving part).
 ## functions:
 
 ### mouse updates:
