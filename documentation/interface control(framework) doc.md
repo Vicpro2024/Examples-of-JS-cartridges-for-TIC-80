@@ -25,7 +25,8 @@ xs= x axis size(pixels),\
 ys= y axis size(pixels),\
 on_s= number of value that indicates the sprite to use on the button when held down,\
 off_s= number of value that indicates the sprite to use on the button when not held down,\
-tc = Use the color that will become transparent on the outside of the Sprite.
+tc = Use the color that will become transparent on the outside of the Sprite,\
+sc = scale;
 
 ### slides:
 a series of data that a slide needs, none should be missing(use let).\
@@ -41,7 +42,8 @@ y_val = if the slide moves along the y-axis,\
 bx: initial x-coordinate of the ball (moving part, relative to the slide coordinate),\
 by: initial y-coordinate of the ball (moving part, relative to the slide coordinate),\
 bxs: size x of the ball (moving part),\
-bys: size y of the ball (moving part).
+bys: size y of the ball (moving part),/
+sc = scale;
 ## functions:
 
 ### mouse updates:
