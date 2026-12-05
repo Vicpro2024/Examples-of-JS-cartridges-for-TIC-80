@@ -18,17 +18,33 @@ function: mouse_up() without arguments\
 It is only used to update the mouse and is required for any other function to work (it is recommended to place it in the first lines of the function "TIC").
 
 ### button area:
-function: btar(bt,x,y,fl)\
+function: btar(bt,x,y)\
 arguments: \
 bt = button name,\
 x = x position of button,\
 y = y position of button,\
 return: bool-if the mouse is over the specified button at the specified coordinates(The same button but in different coordinates is considered another instance, or in other words, it is false).
 
-### button hold
-function: bthd(bt,x,y,fl)\
+### button held:
+function: bthd(bt,x,y)\
 arguments: \
 bt = button name,\
 x = x position of button,\
 y = y position of button,\
 return: bool-if you are clicking on that specific instance (left click between the initial and final position of the button)
+
+### button pressed:
+function: btpr(bt,x,y)\
+arguments: \
+bt = button name,\
+x = x position of button,\
+y = y position of button,\
+return: bool - true on the first frame the button was pressed;
+
+### button released:
+function: btrl(bt,x,y)\
+arguments: \
+bt = button name,\
+x = x position of button,\
+y = y position of button,\
+return: bool - true on the first frame the button was released;
