@@ -12,7 +12,7 @@ off_s= number of value that indicates the sprite to use on the button when not h
 tc = Use the color that will become transparent on the outside of the Sprite.
 
 ## functions:
-fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
+
 ### mouse updates:
 function: mouse_up() without arguments\
 It is only used to update the mouse and is required for any other function to work (it is recommended to place it in the first lines of the function "TIC").
@@ -48,3 +48,12 @@ bt = button name,\
 x = x position of button,\
 y = y position of button,\
 return: bool - true on the first frame the button was released;
+
+### render button:
+function: rdbt(bt,x,y,fl)\
+arguments: \
+bt = button name,\
+x = x position of button,\
+y = y position of button,\
+fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
+Makes the button render on the screen.
