@@ -88,3 +88,19 @@ x = x position of button,\
 y = y position of button,\
 fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
 Makes the button render on the screen.
+
+### slide update value
+function sluv(sl,x,y)
+arguments: \
+sl = slide name,\
+x = x position of slide,\
+y = y position of slide,\
+This allows the slide to be updated frame by frame.
+
+### slide render
+function: rdsl(sl,x,y,fl)
+sl = slide name,\
+x = x position of slide,\
+y = y position of slide,\
+fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
+Makes the slide render on the screen.
