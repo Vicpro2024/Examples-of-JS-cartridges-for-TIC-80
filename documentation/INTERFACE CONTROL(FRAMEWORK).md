@@ -2,13 +2,13 @@
 
 ## data groups:
 ### buttons:
-a series of data that a button needs, none should be missing(use const or let).
-bt_id={xs,ys,on_s,off_s,fl,tc}
-bt_id = button name,
-xs= x axis size(pixels),
-ys= y axis size(pixels),
-on_s= number of value that indicates the sprite to use on the button when held down,
-off_s= number of value that indicates the sprite to use on the button when not held down,
+a series of data that a button needs, none should be missing(use const or let).\
+bt_id={xs,ys,on_s,off_s,fl,tc}\
+bt_id = button name,\
+xs= x axis size(pixels),\
+ys= y axis size(pixels),\
+on_s= number of value that indicates the sprite to use on the button when held down,\
+off_s= number of value that indicates the sprite to use on the button when not held down,\
 tc = Use the color that will become transparent on the outside of the Sprite.
 
 ## functions:
