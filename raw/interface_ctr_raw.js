@@ -1,12 +1,10 @@
 // title:   interface control(framework)
 // author:  vortex-stars
 // desc:    A rendering system framework for buttons, animated bars, joysticks, and other on-screen elements. Created for TIC-80,using js not lua.
-// site:    no site
 // license: MIT License
 // warning: Remember to provide credits to vortex-stars 
 // version: 0.1
 // script:  js
-// input: mouse
 
 const bt_e={
 xs:24,ys:8,
