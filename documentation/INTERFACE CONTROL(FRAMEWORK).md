@@ -1,5 +1,11 @@
 # interface control documentaion
 
+## data groups:
+### buttons:
+a series of data that a button needs, none should be missing(use const or let).
+bt_r={xs,ys,on_s,off_s,sc,fl,-tc}
+
+
 ## functions:
 
 ### mouse updates:
