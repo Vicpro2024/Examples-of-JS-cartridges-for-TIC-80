@@ -25,7 +25,7 @@ xs= x axis size(pixels),\
 ys= y axis size(pixels),\
 on_s= number of value that indicates the sprite to use on the button when held down,\
 off_s= number of value that indicates the sprite to use on the button when not held down,\
-tc = Use the color that will become transparent on the outside of the Sprite,\
+tc = Use the color that will become transparent on the outside of the Sprite, \
 sc = scale;
 
 ### slides:
