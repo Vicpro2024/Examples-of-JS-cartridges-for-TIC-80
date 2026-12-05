@@ -3,8 +3,13 @@
 ## data groups:
 ### buttons:
 a series of data that a button needs, none should be missing(use const or let).
-bt_r={xs,ys,on_s,off_s,sc,fl,-tc}
-
+bt_id={xs,ys,on_s,off_s,fl,tc}
+bt_id = button name,
+xs= x axis size(pixels),
+ys= y axis size(pixels),
+on_s= number of value that indicates the sprite to use on the button when held down,
+off_s= number of value that indicates the sprite to use on the button when not held down,
+tc = Use the color that will become transparent on the outside of the Sprite.
 
 ## functions:
 
@@ -13,9 +18,10 @@ function: mouse_up() without arguments
 It is only used to update the mouse and is required for any other function to work (it is recommended to place it in the first lines of the function "TIC").
 
 ### button area:
-function: btar(bt,x,y)
+function: btar(bt,x,y,fl)
 arguments: 
 bt = button name,
 x = x position of button,
-y = y position of button;
+y = y position of button,
+fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;
 return: true if the mouse is over the specified button at the specified coordinates(The same button but in different coordinates is considered another instance, or in other words, it is false).
