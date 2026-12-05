@@ -12,18 +12,18 @@ off_s= number of value that indicates the sprite to use on the button when not h
 tc = Use the color that will become transparent on the outside of the Sprite.
 
 ###  mouse data(just read):
- m={x:0,y:0,left:false,middle:false,right:false };
-x = mouse x position
-y = mouse y position
-left = Hold down the left mouse button anywhere on the screen.
-middle = Hold down the middle mouse button anywhere on the screen,(it is not supported on Android).
-right = Hold down the right mouse button anywhere on the screen,(it is not supported on Android).
+ m={x:0,y:0,left:false,middle:false,right:false };\
+x = mouse x position,\
+y = mouse y position,\
+left = Hold down the left mouse button anywhere on the screen,\
+middle = Hold down the middle mouse button anywhere on the screen,(it is not supported on Android),\
+right = Hold down the right mouse button anywhere on the screen,(it is not supported on Android).\
 
-m_prev={x:0,y:0,left:false,middle:false,right:false }
-x = mouse x position in the previous frame
-y = mouse y position in the previous frame
-left = Hold down the left mouse button anywhere on the screen in the previous frame.
-middle = Hold down the middle mouse button anywhere on the screen in the previous frame,(it is not supported on Android).
+m_prev={x:0,y:0,left:false,middle:false,right:false }\
+x = mouse x position in the previous frame,\
+y = mouse y position in the previous frame,\
+left = Hold down the left mouse button anywhere on the screen in the previous frame,\
+middle = Hold down the middle mouse button anywhere on the screen in the previous frame,(it is not supported on Android),\
 right = Hold down the right mouse button anywhere on the screen in the previous frame,(it is not supported on Android).
 
 
