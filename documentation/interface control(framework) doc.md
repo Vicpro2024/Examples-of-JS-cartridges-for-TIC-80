@@ -1,7 +1,8 @@
 # interface control documentaion
 ## how to get files:
 1- With examples: already on the website: https://tic80.com/dev/vortexstarts/interface_control_framework and download its cartridge.\
-2-2- No examples, but as a cartridge: found in the raw folder on GitHub using the file interface_crt_raw_{version}.tic\
+2- No examples, but as a cartridge: found in the raw folder on GitHub using the file interface_crt_raw_{version}.tic \
+3-Raw code in JavaScript: found in raw folder on github using the file interface_crt_raw.js
 
 ## data groups:
 
