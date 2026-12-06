@@ -106,9 +106,18 @@ This allows the slide to be updated frame by frame.
 
 ### slide render
 function: rdsl(sl,x,y,fl)
+arguments: \
 sl = slide name,\
 x = x position of slide,\
 y = y position of slide,\
 sc = scale; (optional),\
 fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
 Makes the slide render on the screen.
+
+### bar set
+function: bst(bar,val)
+arguments: \
+bar = bar name,\
+val = numerical value;\
+sets the value of a bar of any type to a specific value.
+
