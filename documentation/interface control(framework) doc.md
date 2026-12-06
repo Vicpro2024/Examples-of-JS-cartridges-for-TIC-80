@@ -121,3 +121,17 @@ bar = bar name,\
 val = numerical value;\
 sets the value of a bar of any type to a specific value.
 
+### bar addiction
+function: badd(bar,val)
+arguments: \
+bar = bar name,\
+val = numerical value;\
+
+adds a certain value to the value of a bar of any type.
+
+### bar subtraction
+function: bsub(bar,val)
+arguments: \
+bar = bar name,\
+val = numerical value;\
+remove a certain value to the value of a bar of any type.
