@@ -30,7 +30,7 @@ ys= y axis size(pixels),\
 on_s= number of value that indicates the sprite to use on the button when held down,\
 off_s= number of value that indicates the sprite to use on the button when not held down,\
 tc = Use the color that will become transparent on the outside of the Sprite, \
-sc = scale;
+
 
 ### slides:
 a series of data that a slide needs, none should be missing(use let).\
@@ -47,7 +47,7 @@ bx: initial x-coordinate of the ball (moving part, relative to the slide coordin
 by: initial y-coordinate of the ball (moving part, relative to the slide coordinate),\
 bxs: size x of the ball (moving part),\
 bys: size y of the ball (moving part),\
-sc = scale;
+
 ## functions:
 
 ### mouse updates:
@@ -92,6 +92,7 @@ arguments: \
 bt = button name,\
 x = x position of button,\
 y = y position of button,\
+sc = scale; (optional),\
 fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
 Makes the button render on the screen.
 
@@ -108,5 +109,6 @@ function: rdsl(sl,x,y,fl)
 sl = slide name,\
 x = x position of slide,\
 y = y position of slide,\
+sc = scale; (optional),\
 fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
 Makes the slide render on the screen.
