@@ -33,7 +33,7 @@ tc = Use the color that will become transparent on the outside of the Sprite, \
 
 
 ### slides:
-a series of data that a slide needs, none should be missing(use let).\
+a series of data that a slide needs, none should be missing(use let or const).\
 sl_id={xs,ys,on_s,off_s,tc,x_val,y_val}\
 sl_id = slide name,\
 xs= x axis size(pixels),\
@@ -49,12 +49,15 @@ bxs: size x of the ball (moving part),\
 bys: size y of the ball (moving part),\
 
 ### continuous bar
-a series of data that a slide needs, none should be missing(use let).\
+a series of data that a continuous bar needs, none should be missing(use let or const).\
+bar_id={val,max,xs,ys,tc,ver,rt,ssf,smf,sef,sse,sme,see};
+br_id = bar name,\
 val = start bar value,\
 max = max bar value,\
 xs = x axis size(pixels),\
 ys = y axis size(pixels),\
-ver =i f the bar is vertical (if false it is horizontal),\
+tc = Use the color that will become transparent on the outside of the Sprite,\
+ver = bool- if the bar is vertical (if false it is horizontal),\
 rt = Rotate the texture (use rt:1 with the horizontal bar textures for a vertical bar). rt like 2, 3 doesn't do anything useful,\
 ssf = number of value that indicates the sprite to start full bar piece,\
 sse = number of value that indicates the sprite to start empty bar piece,\
@@ -63,6 +66,16 @@ sme = number of value that indicates the sprite to middle empty bar piece,\
 sef = number of value that indicates the sprite to end full bar piece,\
 see = number of value that indicates the sprite to end empty bar piece,\
 
+### unique bar
+a series of data that a unique bar needs, none should be missing(use let or const).\
+bar_id={val,max,xs,ys,};
+br_id = bar name,\
+val = start bar value,\
+max = max bar value,\
+xs = x axis size(pixels),\
+ys = y axis size(pixels),\
+tc = Use the color that will become transparent on the outside of the Sprite,\
+fms: [sprites]
 ## functions: 
 ### mouse updates:
 function: mouse_up() without arguments\
