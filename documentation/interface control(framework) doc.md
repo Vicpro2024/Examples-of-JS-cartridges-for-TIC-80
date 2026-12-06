@@ -38,7 +38,7 @@ sl_id={xs,ys,on_s,off_s,tc,x_val,y_val}\
 sl_id = slide name,\
 xs= x axis size(pixels),\
 ys= y axis size(pixels),\
-bk_s= number of value that indicates the sprite to slide background ,\
+bk_s= number of value that indicates the sprite to slide background,\
 bl_s= number of value that indicates the sprite to slide ball(moving part),\
 tc = Use the color that will become transparent on the outside of the Sprite,\
 x_val = if the slide moves along the x-axis,\
@@ -48,8 +48,22 @@ by: initial y-coordinate of the ball (moving part, relative to the slide coordin
 bxs: size x of the ball (moving part),\
 bys: size y of the ball (moving part),\
 
-## functions:
+### continuous bar
+a series of data that a slide needs, none should be missing(use let).\
+val = start bar value,\
+max = max bar value,\
+xs = x axis size(pixels),\
+ys = y axis size(pixels),\
+ver =i f the bar is vertical (if false it is horizontal),\
+rt = Rotate the texture (use rt:1 with the horizontal bar textures for a vertical bar). rt like 2, 3 doesn't do anything useful,\
+ssf = number of value that indicates the sprite to start full bar piece,\
+sse = number of value that indicates the sprite to start empty bar piece,\
+smf = number of value that indicates the sprite to middle full bar piece,\
+sme = number of value that indicates the sprite to middle empty bar piece,\
+sef = number of value that indicates the sprite to end full bar piece,\
+see = number of value that indicates the sprite to end empty bar piece,\
 
+## functions: 
 ### mouse updates:
 function: mouse_up() without arguments\
 It is only used to update the mouse and is required for any other function to work (it is recommended to place it in the first lines of the function "TIC").
