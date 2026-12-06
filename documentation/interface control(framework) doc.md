@@ -68,14 +68,21 @@ see = number of value that indicates the sprite to end empty bar piece,\
 
 ### unique bar
 a series of data that a unique bar needs, none should be missing(use let or const).\
-bar_id={val,max,xs,ys,};
+bar_id={val,max,xs,ys,tc,fms:[sprites]};
 br_id = bar name,\
 val = start bar value,\
 max = max bar value,\
 xs = x axis size(pixels),\
 ys = y axis size(pixels),\
 tc = Use the color that will become transparent on the outside of the Sprite,\
-fms: [sprites]
+fms: [sprites] List with each number, each sprite of each frame of the bar from empty to full.\
+
+### icons bar
+
+
+
+
+
 ## functions: 
 ### mouse updates:
 function: mouse_up() without arguments\
