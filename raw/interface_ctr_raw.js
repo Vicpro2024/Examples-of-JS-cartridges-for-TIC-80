@@ -1,3 +1,4 @@
+
 let m={x:0,y:0,left:false,middle:false,right:false };
 let m_prev={x:0,y:0,left:false,middle:false,right:false }
 
@@ -91,7 +92,7 @@ cs=isf?bar.ssf:bar.sse;
 cs=isf?bar.sef:bar.see;
 }else{
 cs=isf?bar.smf:bar.sme;}
-spr(cs,tx,ty,0,sc,0,bar.rt,1,1);
+spr(cs,tx,ty,bar.tc,sc,0,bar.rt,1,1);
 }}
 
 function rdbun(bar,x,y,sc,fl,rt){
