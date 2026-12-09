@@ -30,7 +30,7 @@ return btar(bt,x,y)&&m.left
 }
 
 function btpr(bt,x,y){
-return btar(bt,x,y) && m.left && !m_prev.left;
+return btar(bt,x,y)&&m.left&&!m_prev.left;
 }
 
 function btrl(bt,x,y){
@@ -43,8 +43,7 @@ if(sl.x_val){
 let new_bx=m.x-x;
 if(new_bx<0)new_bx=0;
 if(new_bx>(sl.xs*sl.sc)-sl.bxs)new_bx=(sl.xs*sl.sc)-sl.bxs;
-sl.bx=new_bx;
-}
+sl.bx=new_bx;}
 if(sl.y_val){
 let new_by=m.y-y;
 if(new_by<0)new_by=0;
@@ -68,7 +67,7 @@ bst(bar,bar.val-val);
 
 function rdbt(bt,x,y,fl,sc){
 var rs=bthd(bt,x,y)?bt.off_s:bt.on_s
- spr(rs,x,y,bt.tc,sc,fl,0,bt.xs/8,bt.ys/8)
+spr(rs,x,y,bt.tc,sc,fl,0,bt.xs/8,bt.ys/8)
 }
 
 function rdsl(sl,x,y,fl){
@@ -106,50 +105,50 @@ spr(cs,x,y,bar.tc,sc,fl,rt,bar.xs/8,bar.ys/8);
 }
 
 function rdbi(bar,x,y,sc){
-let ti=bar.max; 
-for (let i=0;i<bar.max;i++){
-let icx=x+(i*(bar.sp*sc));
-let cs=-1;
- if(bar.val>=i+1){
-cs=bar.s_f;
+let ss=bar.sp||8;
+for(let i=0;i<bar.max;i++){
+let icx=bar.x_val?x+(i*(ss*sc)):x;
+let icy=bar.y_val?y+(i*(ss*sc)):y;
+let cs = -1;
+if(bar.val>=i+1){
+cs=bar.sf;
 }else if(bar.val>i&&bar.val<i+1&&bar.hh) {
 cs=bar.sh;
 }else{
 if(bar.se){
 cs=bar.sey;
-}else{
-continue; 
-}}
+}else{continue;}}
 if(cs!==-1){
-spr(cs,icx,y,0,sc,0,0,1,1);
+let wt=(bar.xs||8)/8;
+let ht=(bar.ys||8)/8;
+spr(cs,icx,icy,0,sc,bar.fl||0,bar.rt||0,wt,ht);
 }}}
 
-const bt_e={
+const bte={
 xs:8,ys:8,
 on_s:0,off_s:0,
 tc:0,
 }
 
-let sl_e= {
+let sle={
 xs:8,ys:16,
 bk_s:0,bl_s:0,
 tc:0,
-x_val:false,
+x_val:true,
 y_val:true,
 bx:0,
 by:8,
 bxs:8,
-bys:8,
-sc:2
+bys:8
 }
 
-const bar_cn_e={
+const barcne={
 val:50,max:100,
 xs:8, 
 ys:96,
-sc:2,
 ver:true,
 rt:0,
+tc:0,
 ssf:3,  
 smf:4, 
 sef:5, 
@@ -158,23 +157,29 @@ sme:1,
 see:2 
 };
 
-const bar_un_e={
+let barune={
 val:50,max:1000,
 xs:8, 
 ys:64,
 tc:0,
 fms:[6,8,10,12,14]
 };
-const bar_i_e={
-val:5,max:10,       
-x:10,y:30,                         
-sp:9,            
+
+let barie={
+val:7.5,max:10,       
+xs:16,
+ys:16,                        
+sp:17,   
+tc:0,     
+x_val: false,
+y_val:true,
 hh:false,       
 se:false,    
 sf:0,           
-sh:1,          
-sey:2           
+sh:2,          
+sey:4          
 };
+
 function TIC(){
 cls(9)
 mouse_up()//not dell never
