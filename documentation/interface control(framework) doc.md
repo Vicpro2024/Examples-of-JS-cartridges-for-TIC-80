@@ -185,8 +185,8 @@ remove a certain value to the value of a bar of any type.
 ### render continuous bar 
 function rdbrct(bar,x,y,sc,rt)\
 bar = bar name,\
-x = x position of button,\
-y = y position of button,\
+x = x position of bar,\
+y = y position of bar,\
 sc = scale(optional),\
 rt= rotate(sprite,optional);\
 Makes the continuos bar render on the screen.
@@ -194,8 +194,8 @@ Makes the continuos bar render on the screen.
 ### render unique bar 
 function rdbrct(bar,x,y,sc,rt)\
 bar = bar name,\
-x = x position of button,\
-y = y position of button,\
+x = x position of bar,\
+y = y position of bar,\
 sc = scale(optional),\
 rt= rotate(sprite,optional),\
 fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
@@ -204,8 +204,8 @@ Makes the unique bar render on the screen.
 ### render icon bar 
 function rdbrct(bar,x,y,sc,rt)\
 bar = bar name,\
-x = x position of button,\
-y = y position of button,\
+x = x position of bar,\
+y = y position of bar,\
 sc = scale(optional),\
 rt= rotate(sprite,optional),\
 fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 = Flip vertically - 3 = Flip both vertically and horizontally;\
