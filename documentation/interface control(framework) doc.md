@@ -183,7 +183,7 @@ val = numerical value;\
 remove a certain value to the value of a bar of any type.
 
 ### render continuous bar 
-function rdbrct(bar,x,y,sc,rt)
+function rdbrct(bar,x,y,sc,rt)\
 bar = bar name,\
 x = x position of button,\
 y = y position of button,\
@@ -192,7 +192,7 @@ rt= rotate(sprite,optional);\
 Makes the continuos bar render on the screen.
 
 ### render unique bar 
-function rdbrct(bar,x,y,sc,rt)
+function rdbrct(bar,x,y,sc,rt)\
 bar = bar name,\
 x = x position of button,\
 y = y position of button,\
@@ -202,7 +202,7 @@ fl = flip (optional,sprite) values:  - 0 = No Flip - 1 = Flip horizontally - 2 =
 Makes the unique bar render on the screen.
 
 ### render icon bar 
-function rdbrct(bar,x,y,sc,rt)
+function rdbrct(bar,x,y,sc,rt)\
 bar = bar name,\
 x = x position of button,\
 y = y position of button,\
