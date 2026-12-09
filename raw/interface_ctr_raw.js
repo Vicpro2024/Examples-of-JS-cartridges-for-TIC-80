@@ -1,4 +1,3 @@
-
 let m={x:0,y:0,left:false,middle:false,right:false };
 let m_prev={x:0,y:0,left:false,middle:false,right:false }
 
@@ -104,7 +103,8 @@ let cs=bar.fms[id];
 spr(cs,x,y,bar.tc,sc,fl,rt,bar.xs/8,bar.ys/8);
 }
 
-function rdbi(bar,x,y,sc){
+function rdbi(bar,x,y,sc,fl,rt){
+if(sc=NaN){sc=1}
 let ss=bar.sp||8;
 for(let i=0;i<bar.max;i++){
 let icx=bar.x_val?x+(i*(ss*sc)):x;
@@ -121,7 +121,7 @@ cs=bar.sey;
 if(cs!==-1){
 let wt=(bar.xs||8)/8;
 let ht=(bar.ys||8)/8;
-spr(cs,icx,icy,0,sc,bar.fl||0,bar.rt||0,wt,ht);
+spr(cs,icx,icy,bar.tc,sc,fl||0,rt||0,wt,ht);
 }}}
 
 const bte={
@@ -170,9 +170,9 @@ val:7.5,max:10,
 xs:16,
 ys:16,                        
 sp:17,   
-tc:0,     
-x_val: false,
-y_val:true,
+tc:-1,     
+x_val:true,
+y_val:false,
 hh:false,       
 se:false,    
 sf:0,           
