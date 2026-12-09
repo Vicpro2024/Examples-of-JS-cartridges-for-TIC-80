@@ -78,10 +78,22 @@ tc = Use the color that will become transparent on the outside of the Sprite,\
 fms: [sprites] List with each number, each sprite of each frame of the bar from empty to full.\
 
 ### icons bar
-
-
-
-
+a series of data that a icons bar needs, none should be missing(use let or const).\
+bar_id={val,max,xs,ys,sp,tc,x_val,y_val,};
+br_id = bar name,\
+val = start bar value,\
+max = max bar value,\
+xs = x axis size(pixels),\
+ys = y axis size(pixels),\
+sp = space between icons,\
+tc = Use the color that will become transparent on the outside of the Sprite,\
+x_val = if the icon bars move on the x-axis (creation order),\
+y_val = if the icon bars move on the y-axis (creation order),\
+hh = whether the icons contain parts that are half-filled or only empty and full,\
+se = whether empty icons should appear or not,\
+sf =  number of value that indicates the sprite to full icon,\
+sey =  number of value that indicates the sprite to empty icon,\
+sh =  number of value that indicates the sprite to half icon(if hh is active).\
 
 ## functions: 
 ### mouse updates:
